@@ -50,6 +50,11 @@ Open-source firmware for the GeekMagic SmallTV, a desk cube with a 1.54" colour 
 
 - [Stock and crypto ticker](https://giovi321.github.io/smalltv-mod/features/ticker/): price, change and a sparkline for up to 8 symbols, from Yahoo Finance, cash.ch or your own webhook, with an optional portfolio P/L page
 - [Claude usage meter](https://giovi321.github.io/smalltv-mod/features/usage/): your 5-hour and 7-day usage with reset countdowns and an animated mascot, sent by [clawdmeter-daemon](https://github.com/giovi321/clawdmeter-daemon) on your PC
+
+  This fork's usage screen: Nunito cards with Turkish labels, a header clock with seconds, and a Claude Code style activity line.
+
+  <img src="docs/public/assets/usage-tr.png" alt="The usage screen of this fork: mascot and clock in the header, 5-hour and weekly cards with Turkish labels, and a spinning star with Çalışıyor at the bottom" width="240" />
+
 - [Plane radar](https://giovi321.github.io/smalltv-mod/features/radar/): nearby aircraft on a scope centred on you, from adsb.fi, adsb.lol, a local ADS-B receiver or a webhook. On the ESP8266 the public feeds need a [relay](https://giovi321.github.io/smalltv-mod/features/radar-relay/) ([#140](https://github.com/giovi321/smalltv-mod/issues/140)), and 3.14.1 or later
 - [Rain radar](https://giovi321.github.io/smalltv-mod/features/rain/): the last 2 hours of rain around you from RainViewer, animated, with an optional wind arrow
 - [Home Assistant screens](https://giovi321.github.io/smalltv-mod/features/ha/): a JSON draw list published over MQTT becomes a full screen
